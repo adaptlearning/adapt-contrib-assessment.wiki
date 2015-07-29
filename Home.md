@@ -20,7 +20,7 @@ It is not a single [question component][3]. It is an extension that provides a s
 
 **Assessment** is configured in the [authoring tool][7] with the attributes that follow. Configuration within the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki) can be found in the [**Assessment** README][6].  
 
-[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-assessment/wiki/Usage-and-Tips)
+[Visit the page dedicated to **Usage and Tips**.](https://github.com/adaptlearning/adapt-contrib-assessment/wiki/Usage-and-Tips)
 
 ### Attributes  
 
