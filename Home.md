@@ -56,9 +56,9 @@ The following properties can be configured for an article. Multiple assessments 
 
 >>**Enabled** (`_isEnabled`): Turns on or off the ability to use **Question Banks**.  
 
->>**Split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. The *position* of the numeral in the list corresponds to the **Quiz Bank ID** assigned to a block. The *value* of the numeral determines how many questions to retrieve from that particular quiz bank. For example, a **Split** with a value of "2,1" would pick 2 questions from the first bank (`"_quizBankID": "1"`) and 1 question from the second bank (`"_quizBankID": "2"`).
+>>**Split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. The *position* of the numeral in the list corresponds to the **Quiz Bank ID** assigned to a block. The *value* of the numeral determines how many questions to retrieve randomly from that particular quiz bank. For example, a **Split** with a value of "2,1" would pick 2 questions from the first bank (`"_quizBankID": "1"`) and 1 question from the second bank (`"_quizBankID": "2"`).
 
->>**Randomised Banks** (`_randomisation`): Determines whether the questions will appear in a random order each time the component is loaded.  
+>>**Randomised Banks** (`_randomisation`): **Split** determined how many questions are selected from each quiz bank. If there are more questions in the bank than specified in the list, the questions are chosen at random. However, they are presented in the same order as the quiz banks. If you would like the presentation order to be shuffled, set **Randomised Banks** to `true`. 
 
 >**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive. Questions and the order in which they are presented are maintained throughout an attempt, should a learner leave the assessment incomplete and return later. (Use either **Randomised Blocks** or **Question Banks**; the value of their **Enabled** attributes must be opposite booleans&mdash; one `true`, the other `false`.)
 
