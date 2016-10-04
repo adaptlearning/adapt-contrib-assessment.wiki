@@ -7,6 +7,7 @@ In Adapt an assessment is a group of questions resulting in a single score. It d
 - the scores from the separate questions are combined  
 - a passing score is specified  
 - the assessment score may be passed to the LMS  
+- [assessment progress may be restored from the LMS](https://github.com/adaptlearning/adapt-contrib-assessment/wiki/Restore-assessment-state)
 - "banks" may be established from which questions are drawn  
 - randomisation may be introduced to the selection of questions  
 
