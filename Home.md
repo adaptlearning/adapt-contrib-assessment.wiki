@@ -1,11 +1,11 @@
-#Assessment  
+# Assessment  
 
 **Assessment** is an *extension* bundled with the [Adapt framework][1].  
 It is not a single [question component][3]. It is an extension that provides a score for all the [question components][3] contained within a single [article](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure) and that communicates the score to the learning management system (LMS) if so configured. It does not display results. Results are presented with the [Assessment Results][5] component (for the results from a single assessment) or the [Assessment Results Total](https://github.com/adaptlearning/adapt-contrib-assessmentResultsTotal) component (for the results from multiple assessments).
 
 [Question components][3] normally work independently of one another. They are sources for immediate feedback during the learning process. There are times, however, when question components are required to work together to test a learner's knowledge. The **Assessment** extension keeps track of performance across question components and displays it in the **Assessment Results** component and, if desired, transmits it to the LMS.  
 
-##Dependencies  
+## Dependencies  
 
 **Assessment** is dependent only on the presence of [question components][3]. But it is commonly used with all of the following:
 + [question components][3]: to measure performance  
