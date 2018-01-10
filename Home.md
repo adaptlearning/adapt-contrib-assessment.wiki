@@ -13,6 +13,7 @@ It is not a single [question component][3]. It is an extension that provides a s
 + [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle/wiki): to prevent the learner from advancing until a block of questions has been completed
 + [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor/wiki): to transmit performance data to an LMS
 + [Assessment Results][5]: to display performance data to the learner
++ [Submit All](https://github.com/cgkineo/adapt-submitAll) -- this optional plugin provides a "Submit All" button functionality that most people expect from an assessment tool. 
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
