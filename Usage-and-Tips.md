@@ -1,4 +1,4 @@
-##Usage  
+## Usage  
 To Do: Add bullets describing situations **Assessment** is good at addressing. 
 
 ### Configuration  
@@ -29,7 +29,7 @@ To set up **Assessment**,
 </ol>  
 <div float align=right><a href="#top">Back to Top</a></div>  
 
-###Tips
+### Tips
 + Sometimes, it's not enough to just set pass or fail assessment feedback&mdash;a learner who's scored 79% might need different advice compared to a learner who's scored 35%. Use the scoring bands in [Assessment Results][5] to associate particular feedback with certain performance ranges. You can set as many bands of feedback as you wish.
 
 + While measuring performance as percentage value is very common, it is not the only method. Scoring bands and pass mark can be configured to use question points. This is can be achieved by allocating a score value per question in the assessment and then setting the pass to occur once a predetermined score is achieved.  
